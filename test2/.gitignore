@@ -1,0 +1,15 @@
+# 分析アウトプット（大容量・毎回変わるため除外）
+comment_analysis/output/
+comment_analysis/analysis_images/
+
+# Excelの一時ファイル
+~$*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
