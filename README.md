@@ -1,0 +1,2 @@
+# comment_analysis
+TikTok/Instagram上のコメントをインポートすると、ポジネガやテーマ分析をしてくれるコード
